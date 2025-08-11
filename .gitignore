@@ -4,4 +4,3 @@ venv/
 .coverage
 .DS_Store
 .coveragerc
-data/
